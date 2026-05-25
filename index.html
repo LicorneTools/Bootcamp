@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="fr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOTCAMP | Licorne Training</title>
+    <style>
+        :root {
+            --bg-color: #000000;
+            --gold: #c5a059;
+            --text-gray: #b0b0b0;
+            --white: #ffffff;
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+        }
+    
+html {
+    scroll-behavior: smooth;
+}
+        * { margin: 0; padding: 0; box-box: border-box; }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--white);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* TYPOGRAPHIE */
+        h1, h2, h3 { font-family: var(--font-serif); text-transform: uppercase; letter-spacing: 2px; }
+        .gold-text { color: var(--gold); }
+        .italic { font-style: italic; color: var(--gold); font-family: var(--font-serif); }
+
+        /* HEADER */
+        header {
+            padding: 20px 20px 0 20px;
+            text-align: center;
+            border-bottom: none;
+        }
+        .logo { max-width: 150px; margin-bottom: 0px; }
+
+        /* HERO SECTION */
+        .hero {
+            padding: 10px 20px 100px;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.2rem; color: var(--text-gray); margin-bottom: 30px; }
+
+        /* DISSONANCE COGNITIVE SECTION */
+        .dissonance {
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #000 0%, #0a0a0a 100%);
+            text-align: center;
+            border-top: 1px solid var(--gold);
+            border-bottom: 1px solid var(--gold);
+            margin: 50px 0;
+        }
+        .dissonance h2 { margin-bottom: 40px; }
+        .comparison {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .card {
+            flex: 1;
+            min-width: 300px;
+            padding: 30px;
+            border: 1px solid #333;
+        }
+        .card.wrong { border-left: 4px solid #800; }
+        .card.right { border-left: 4px solid var(--gold); }
+
+        /* PROGRAMME */
+        .program-section { padding: 60px 20px; max-width: 1000px; margin: 0 auto; }
+        .part { margin-bottom: 100px; }
+        .day {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: #050505;
+            border: 1px solid #1a1a1a;
+        }
+        .time-slot { display: flex; border-bottom: 1px solid #111; padding: 15px 0; }
+        .time { width: 120px; color: var(--gold); font-weight: bold; }
+
+        /* IMAGES */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; margin: 40px 0; }
+        .gallery img { width: 100%; height: auto; transition: 0.5s; }
+        .gallery img:hover {transform: scale(1.02); }
+
+        /* CTA BUTTON */
+        .cta-container {
+            position: fixed;
+            bottom: 30px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            z-index: 1000;
+        }
+        .cta-btn {
+            background-color: var(--gold);
+            color: black;
+            text-decoration: none;
+            padding: 20px 40px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 0;
+            box-shadow: 0 10px 30px rgba(197, 160, 89, 0.3);
+            transition: 0.3s;
+        }
+        .cta-btn:hover { background-color: #ffffff; transform: translateY(-5px); }
+
+        .price { font-size: 2.5rem; margin: 20px 0; color: var(--gold); }
+        footer { padding: 100px 20px 150px; text-align: center; color: #444; font-size: 0.8rem; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .time-slot { flex-direction: column; }
+            .time { margin-bottom: 5px; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Licorne" class="logo">
+</header>
+
+<section class="hero">
+    <p class="italic">Ne venez pas uniquement pour de la théorie.</p>
+    <h1>BOOTCAMP</h1>
+    <p>Vous ne stagnez pas , mais il vous manque une mise à jour.</p>
+    <div class="gallery">
+        <img src="image1.png" alt="Marketing Elite">
+        <img src="image2.png" alt="Leadership">
+    </div>
+</section>
+
+<section class="dissonance">
+    <h2>La dure réalité du marché</h2>
+    <div class="comparison">
+        <div class="card wrong" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3 style="color: #800;">Ce que vous faites aujourd'hui</h3>
+            <p> Vous plafonnez , et vous n'arrivez pas exploiter le vrai potentiel de votre entreprise pourtant votre emploi du temps est déjà très chargé.</p>
+        </div>
+        <div class="card right" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3 class="gold-text">Ce que l'élite exige de vous</h3>
+            <p> Repérez les leviers Stratégiques Marketing et Vente de votre entreprise.  Et déléguez efficacement  votre stratégie de marque pour libérer du temps et de l'énergie mentale pour développer de nouveaux leviers.</p>
+        </div>
+    </div>
+</section>
+
+<div class="program-section">
+    <div class="part">
+        <h2 class="gold-text">Partie 1 : En ligne (Gratuit)</h2>
+        <p class="italic" style="margin-bottom: 30px;">Formation en ligne </p>
+        
+        <div class="day" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3>Jour 1 | 26 mai </h3>
+            <p>Les nouvelles directions du Marketing : Pourquoi vos méthodes actuelles meurent.</p>
+        </div>
+        <div class="day" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3>Jour 2 | 27 mai </h3>
+            <p>Stratégies avancées en Vente </p>
+        </div>
+        <div class="day" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3>Jour 3 | 28 mai </h3>
+            <p>les ajustements nécessaire pour accélérer </p>
+        </div>
+    </div>
+
+    <div class="gallery">
+        <img src="image3.png" alt="Business Transformation">
+        <img src="image4.png" alt="Strategic Planning">
+    </div>
+
+    <div class="part">
+        <h2 class="gold-text">Partie 2 : L'Immersion Totale</h2>
+        <p class="price"> 4 jours et 3 nuits </p>
+        <p class="gold-text">Dans un lieu  privatisé  </p>
+        <br> 
+        <p class="italic">"Le vrai privilège , c'est l'accès à la stratégie pure."</p>
+        <p style="margin-bottom: 40px; color: var(--text-gray);">Inclus : Formations , support pédagogique imprimé , repas gastronomiques ,Networking privé même pour les entrepreneurs introvertis , Masterclass exclusive. (Hors boissons alcoolisées)</p>
+
+        <div class="day" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3 class="gold-text">01 Juin | Fondations & Vision</h3>
+            <div class="time-slot"><div class="time">08h-12h</div><div>Développement d' affaires </div></div>
+            <div class="time-slot"><div class="time">12h-14h</div><div>Déjeuner & Networking : nouez de nouvelles relations</div></div>
+            <div class="time-slot"><div class="time">14h-16h30</div><div>Marketing Stratégique </div></div>
+                <div class="time-slot"><div class="time">16h30-17h30</div><div>Pause café  & Networking : nouez de nouvelles relations</div></div>
+            <div class="time-slot"><div class="time">17h30-19h</div><div>Étude de cas de Marketing </div></div>
+            <div class="time-slot"><div class="time">20h-21h</div><div></div>Renforcement de la personnalité du Leader </div>
+        </div>
+
+        <div class="day" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3 class="gold-text">02 Juin | Spécialisation & Closing</h3>
+            <div class="time-slot"><div class="time">08h-12h</div><div>le Scaling sur le digital </div></div>
+                <div class="time-slot"><div class="time">12h-14h</div><div>Déjeuner & Networking : nouez de nouvelles relations</div></div>
+            <div class="time-slot"><div class="time">14h-16h30</div><div>Marketing Analytique </div></div>
+              <div class="time-slot"><div class="time">16h30-17h30</div><div>Pause café  & Networking : nouez de nouvelles relations</div></div>
+            <div class="time-slot"><div class="time">17h30-19h</div><div>Etude de cas Marketing </div></div>
+            <div class="time-slot"><div class="time">20h-21h</div><div>Masterclass exclusive sur Meta avec un invité </div></div>
+        </div>
+
+        <div class="gallery">
+            <img src="image5.png" alt="Sales Training">
+            <img src="image6.png" alt="Networking">
+        </div>
+
+        <div class="day" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3 class="gold-text">03 Juin | Pratique & Psychologie</h3>
+            <div class="time-slot"><div class="time">08h-12h</div><div>Innovation : comment dévencer les pâles copies </div></div>
+            <div class="time-slot"><div class="time">12h-14h</div><div>Déjeuner & Networking : partage de tips et expériences </div></div>
+            <div class="time-slot"><div class="time">14h-16h30</div><div>Atelier Vente Socratique </div></div>
+              <div class="time-slot"><div class="time">16h30-17h30</div><div>Pause café  & Networking : partage de tips et experiences</div></div>
+              <div class="time-slot"><div class="time">17h30-19h</div><div>Maximisation de Cash  </div></div>
+            <div class="time-slot"><div class="time">20h-21h</div><div>Protocole "Bas les Masques" (Tony Robbins Inspired)</div></div>
+        </div>
+
+        <div class="day" style="opacity: 0.5; transform: translateY(20px); transition: 0.8s ease-out;">
+            <h3 class="gold-text">04 Juin | Culture & Célébration</h3>
+            <div class="time-slot"><div class="time">08h-12h</div><div>Culture d'entreprise & Délégation</div></div>
+            <div class="time-slot"><div class="time">12h-14h</div><div>Déjeuner & Networking : partage de tips et experiences </div></div>
+            <div class="time-slot"><div class="time">14h-16h</div><div>Déléguer son Image de Marque </div></div>
+          <div class="time-slot"><div class="time">16h30-17h30</div><div>Pause café  & Networking : partage de tips et experiences</div></div>
+            <div class="time-slot"><div class="time">18h30-19h</div><div>Remise d'attestations</div></div>
+            <div class="time-slot"><div class="time">19h-21h</div><div>Soirée de camaraderie & Networking Final</div></div>
+        </div>
+    </div>
+
+    <div class="gallery">
+        <img src="image7.png" alt="Success">
+    </div>
+</div>
+
+<footer>
+    <p>PLACES VOLONTAIREMENT LIMITÉES POUR GARANTIR L'EXCLUSIVITÉ.</p>
+    <p>© 2026 LICORNE TRAINING - MADAGASCAR</p>
+</footer>
+
+<div class="cta-container">
+    <a href="https://wa.me/261343212369" class="cta-btn">Contactez par WhatsApp</a>
+</div>
+
+<script>
+    // Animation subtile au scroll
+    window.addEventListener('scroll', () => {
+        const cards = document.querySelectorAll('.day, .card');
+        cards.forEach(card => {
+            const rect = card.getBoundingClientRect();
+            if(rect.top < window.innerHeight - 50) {
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }
+        });
+    });
+
+    // Style ini''tial pour animation
+    document.querySelectorAll('.day, .card').forEach(el => {
+        el.style.opacity = '0.5';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'all 0.8s ease-out';
+    });
+</script>
+
+
+</body></html>
